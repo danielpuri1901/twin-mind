@@ -1,7 +1,18 @@
 {
   "BudgetName": "twin-mind-monthly",
-  "BudgetLimit": { "Amount": "50", "Unit": "USD" },
+  "BudgetLimit": {
+    "Amount": "50",
+    "Unit": "USD"
+  },
   "TimeUnit": "MONTHLY",
   "BudgetType": "COST",
-  "CostTypes": { "IncludeCredit": false, "IncludeRefund": false }
+  "CostTypes": {
+    "IncludeCredit": false,
+    "IncludeRefund": false
+  },
+  "CostFilters": {
+    "TagKeyValue": [
+      "user:project$twin-mind"
+    ]
+  }
 }

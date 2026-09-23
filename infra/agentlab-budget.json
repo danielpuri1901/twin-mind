@@ -1,0 +1,18 @@
+{
+  "BudgetName": "agentlab-monthly-cost",
+  "BudgetLimit": {
+    "Amount": "50",
+    "Unit": "USD"
+  },
+  "TimeUnit": "MONTHLY",
+  "BudgetType": "COST",
+  "CostTypes": {
+    "IncludeCredit": false,
+    "IncludeRefund": false
+  },
+  "CostFilters": {
+    "TagKeyValue": [
+      "user:project$agentlab"
+    ]
+  }
+}
